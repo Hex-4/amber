@@ -1,0 +1,9 @@
+// "Flatrave"
+// @license CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+// @by Felix Roos
+samples('tidal-drum-machines.json',
+			'github:ritchse/tidal-drum-machines/main/machines/',
+			{ prebake: true, tag: 'drum-machines' })
+
+
+
